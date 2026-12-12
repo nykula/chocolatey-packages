@@ -1,8 +1,8 @@
 ﻿$ErrorActionPreference = 'Stop'
 
 $packageName = 'servo'
-$url64       = 'https://github.com/servo/servo/releases/download/v0.8.0/servo-x86_64-windows-msvc.exe'
-$checksum64  = '971c2c6ba6e3147ec32047d518047f2577bef5ffe91ce43e56def49fb45752a8'
+$url64       = 'https://github.com/servo/servo/releases/download/v0.9.0/servo-x86_64-windows-msvc.exe'
+$checksum64  = '7c378053f812a87a768dcb1d104ad16d74f2a76f7288f96b25c1f295a6b4d308'
 
 $packageArgs = @{
   packageName    = $packageName
